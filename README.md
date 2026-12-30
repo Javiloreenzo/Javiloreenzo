@@ -15,7 +15,7 @@ Describes en una frase qué te apetece ver y te recomienda películas que están
 - ✅ **Más de 1.400 pruebas automáticas** y publicación automatizada en un servidor propio
 - 💬 **Mejorado con lo que cuentan los usuarios**, desde el primer día de la beta
 
-**[Probar la web →](https://thegodfilm.duckdns.org)** · **[Cómo funciona y qué decisiones hay detrás →](https://github.com/Javiloreenzo/TheGodFilm-escaparate)**
+**[Probar la web →](https://thegodfilm.duckdns.org)** · **[Conocer el proyecto →](https://github.com/Javiloreenzo/TheGodFilm-escaparate)**
 
 ## Tecnologías
 
