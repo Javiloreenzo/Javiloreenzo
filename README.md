@@ -3,7 +3,8 @@
 **Software Engineer**, formado en la Universidade da Coruña. Disfruto creando productos con el usuario final en mente desde el día 1, y busco mejorar mis habilidades y crecer como profesional.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/javier-lorenzo-blanco-9aa5b13a4/)
-[![Correo](https://img.shields.io/badge/Correo-30363d?style=for-the-badge&logo=gmail&logoColor=white)](mailto:javiloreenzo@gmail.com)
+
+📫 javiloreenzo@gmail.com
 
 ## [TheGodFilm](https://github.com/Javiloreenzo/TheGodFilm-escaparate)
 
